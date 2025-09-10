@@ -62,15 +62,15 @@ if st.sidebar.button("Predict Yield"):
 
 # Footer
 st.markdown("---")
-st.markdown("Developed with ❤️ by [Pooja Shetty](https://github.com/poojashy) and [Hamza](https://www.linkedin.com/in/poojashy/)")
+st.markdown("Developed with ❤️ by [Abhin](https://github.com/abhin) ")
 
 # Social Media Links
 social_media_links = [
     "https://www.facebook.com/ThisIsAnExampleLink",
     "https://www.youtube.com/ThisIsAnExampleLink",
     "https://www.instagram.com/ThisIsAnExampleLink",
-    "https://github.com/poojashy",
-    "https://www.linkedin.com/in/poojashy/"
+    "https://github.com/abhin",
+    "https://www.linkedin.com/in/abhin/"
 ]
 
 # Create social media icons
